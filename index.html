@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AGHAJANYANS AGENCY | ԳԵՐՇՔԵՂ ԱՆՇԱՐԺ ԳՈՒՅՔԻ ՊԼԱՏՖՈՐՄ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Three.js library from a high-speed secure cloud CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- LUXURY ARCHITECTURAL PRELOADER -->
+    <div id="agency-preloader">
+        <div class="loader-content-wrap">
+            <div class="gold-matrix-spinner"></div>
+            <h1 class="loader-brand">AGHAJANYANS</h1>
+            <p class="loader-sub">REAL ESTATE AGENCY</p>
+            <div class="loader-track"><div class="loader-fill" id="load-progress"></div></div>
+            <div class="loader-status">ՄԱՏՐԻՑԱՅԻ ԲԵՌՆՈՒՄ <span id="load-pct">0%</span></div>
+        </div>
+    </div>
+
+    <!-- MAIN THREE.JS 3D INTERACTIVE CANVAS RENDERER -->
+    <canvas id="luxury-3d-canvas"></canvas>
+
+    <!-- CINEMATIC SCREEN FILTER RIG -->
+    <div class="cinematic-overlay-rig">
+        <div class="vignette-layer"></div>
+        <div class="grain-layer"></div>
+    </div>
+
+    <!-- AGHAJANYANS SYSTEM FIXED HEADER -->
+    <header class="agency-header">
+        <div class="header-glass-bg"></div>
+        <div class="header-inner">
+            <div class="agency-logo-block">
+                <a href="#" class="brand-anchor">
+                    <span class="brand-txt">AGHAJANYANS <small>AGENCY</small></span>
+                </a>
+            </div>
+            <nav class="desktop-navigation">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-panel="0">ԳԼԽԱՎՈՐ</a></li>
+                    <li><a href="#" class="nav-link" data-panel="1">ՓՈՐՁԱՌՈՒԹՅՈՒՆ</a></li>
+                    <li><a href="#" class="nav-link" data-panel="2">3D ՑՈՒՑԱՍՐԱՀ</a></li>
+                    <li><a href="#" class="nav-link" data-panel="3">ՄԵՐ ՀԱՍՑԵՆ</a></li>
+                    <li><a href="#" class="nav-link" data-panel="4">ԿԱՊ</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta-actions">
+                <a href="tel:+37493458845" class="quick-call-anchor">+374 (93) 45-88-45</a>
+                <button class="mobile-hamburger" id="nav-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- EDITORIAL SCROLL INTERACTIVE RIG -->
+    <main id="storyboard-matrix-wrapper">
+
+        <!-- SECTION 0: LANDING STATEMENT -->
+        <section class="story-panel active" data-panel-index="0">
+            <div class="panel-inner">
+                <span class="section-tagline">ԱՆՇԱՐԺ ԳՈՒՅՔԻ ԳԵՐՇՔԵՂ ԳՈՐԾԱԿԱԼՈՒԹՅՈՒՆ</span>
+                <h2 class="panel-headline">ՁԵՐ ՊՐԵՄԻՈՒՄ <br><span class="gold-gradient-txt">ԱՊԱԳԱՆ ԱՅՍՏԵՂ Է</span></h2>
+                <div class="geometric-separator"></div>
+                <p class="panel-paragraph">Aghajanyans Agency-ն սահմանում է էլիտար անշարժ գույքի ձեռքբերման նոր նշաձող Երևանում։ Մենք միավորում ենք բարձրակարգ ճարտարապետությունն ու անվտանգ ներդրումները։</p>
+                <div class="btn-group">
+                    <a href="#" class="luxury-action-btn scroll-trigger-next">ԲԱՑԱՀԱՅՏԵԼ ԷԼԻՏԱՐ ԳՈՒՅՔԸ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: METRICS & BRAND AUTHORITY -->
+        <section class="story-panel" data-panel-index="1">
+            <div class="panel-inner">
+                <span class="section-tagline">19 ՏԱՐՎԱ ՀԵՂԻՆԱԿՈՒԹՅՈՒՆ</span>
+                <h2 class="panel-headline">ԹՎԵՐՈՎ ԱՎԵԼԻ <br><span class="gold-gradient-txt">ՔԱՆ ԽՈՍՈՒՆ</span></h2>
+                <div class="geometric-separator"></div>
+                
+                <div class="metrics-premium-grid">
+                    <div class="metric-card">
+                        <div class="metric-val">19</div>
+                        <div class="metric-lbl">Տարվա աշխատանքային փորձ շուկայում</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val">10.000+</div>
+                        <div class="metric-lbl">Ամբողջությամբ գոհ և երջանիկ հաճախորդներ</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val">1.165</div>
+                        <div class="metric-lbl">Հավատարիմ հետևորդներ սոցիալական մեդիայում</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val">564</div>
+                        <div class="metric-lbl">Բացառիկ հրապարակված պրեմիում օբյեկտներ</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THREEJS INTERACTIVE DEMO INSTRUCTIONS -->
+        <section class="story-panel" data-panel-index="2">
+            <div class="panel-inner">
+                <span class="section-tagline">ԻՆՏԵՐԱԿՏԻՎ ՏԱՐԱԾՈՒԹՅՈՒՆ</span>
+                <h2 class="panel-headline">3D ԵՌԱՉԱՓ <br><span class="gold-gradient-txt">ՄՈԴԵԼԱՎՈՐՈՒՄ</span></h2>
+                <div class="geometric-separator"></div>
+                <p class="panel-paragraph">Ֆոնում պատկերված է եռաչափ էլիտար կառույցի մատրիցան։ Այն արձագանքում է Ձեր յուրաքանչյուր շարժմանը։</p>
+                <div class="three-instruction-box">
+                    <span class="pulsing-radar-dot"></span>
+                    <p class="instruction-txt">💡 Շարժեք մկնիկը կամ սահեցրեք էկրանը՝ 3D ճարտարապետական կմախքի դիտանկյունը և լուսային դաշտը փոփոխելու համար։</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PHYSICAL HQ ADDRESS -->
+        <section class="story-panel" data-panel-index="3">
+            <div class="panel-inner">
+                <span class="section-tagline">ԳԼԽԱՄԱՍԱՅԻՆ ԳՐԱՍԵՆՅԱԿ</span>
+                <h2 class="panel-headline">ՄԵՐ ՀԱՍՑԵՆ <br><span class="gold-gradient-txt">ԵՐԵՎԱՆԻ ՍՐՏՈՒՄ</span></h2>
+                <div class="geometric-separator"></div>
+                <p class="panel-paragraph">Սիրով հրավիրում ենք Ձեզ անհատական խորհրդատվության մեր պրեմիում դասի գրասենյակում, որտեղ կքննարկենք Ձեր բոլոր պահանջները։</p>
+                
+                <div class="address-luxury-badge">
+                    <div class="badge-icon-wrap">📍</div>
+                    <div class="badge-content">
+                        <span class="badge-title">ՆԱԼԲԱՆԴՅԱՆ 7/1</span>
+                        <span class="badge-sub">Երևան, Հայաստան (Nalbandyan 7/1, Yerevan)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: REAL ESTATE CONTACT FORM MATRIX -->
+        <section class="story-panel" data-panel-index="4">
+            <div class="panel-inner">
+                <span class="section-tagline">ԱՆՀԱՏԱԿԱՆ ԳՈՐԾԱՐՔՆԵՐ</span>
+                <h2 class="panel-headline">ԿԱՊՆՎԵԼ <br><span class="gold-gradient-txt">ՄԵԶ ՀԵՏ</span></h2>
+                <div class="geometric-separator"></div>
+                
+                <div class="contact-terminal-grid">
+                    <div class="phone-links-cluster">
+                        <a href="tel:+37493458845" class="phone-terminal-card">
+                            <span class="terminal-lbl">ԳԼԽԱՎՈՐ ՕՊԵՐԱՏՈՐ</span>
+                            <span class="terminal-num">+374 (93) 45-88-45</span>
+                        </a>
+                        <a href="tel:+37495458845" class="phone-terminal-card">
+                            <span class="terminal-lbl">ՄԱՍՆԱԳԵՏԻ ՈՒՂԻՂ ԿԱՊ</span>
+                            <span class="terminal-num">+374 (95) 45-88-45</span>
+                        </a>
+                    </div>
+                    
+                    <div class="messenger-grid-api">
+                        <a href="https://wa.me/37493458845" target="_blank" class="msg-box-api wa-api">WhatsApp Օնլայն</a>
+                        <a href="viber://chat?number=+37493458845" target="_blank" class="msg-box-api vb-api">Viber Չաթ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RIGHT FIXED TIMELINE DOT INDICATORS -->
+    <div class="luxury-sidebar-timeline">
+        <div class="timeline-rail"><div class="timeline-indicator-core" id="rail-fill"></div></div>
+        <div class="timeline-bullet-nodes">
+            <div class="bullet-node active" data-panel="0"><span class="bullet-label">ԳԼԽԱՎՈՐ</span><span class="bullet-idx">01</span></div>
+            <div class="bullet-node" data-panel="1"><span class="bullet-label">ԹՎԵՐՈՎ</span><span class="bullet-idx">02</span></div>
+            <div class="bullet-node" data-panel="2"><span class="bullet-label">3D ՄՈԴԵԼ</span><span class="bullet-idx">03</span></div>
+            <div class="bullet-node" data-panel="3"><span class="bullet-label">ՀԱՍՑԵ</span><span class="bullet-idx">04</span></div>
+            <div class="bullet-node" data-panel="4"><span class="bullet-label">ԿԱՊ</span><span class="bullet-idx">05</span></div>
+        </div>
+    </div>
+
+    <!-- MECHANICAL NAVIGATION CONTROL BUTTON WHEELS -->
+    <div class="matrix-navigation-wheels">
+        <button class="wheel-action-btn" id="go-prev" aria-label="Previous">↑</button>
+        <button class="wheel-action-btn" id="go-next" aria-label="Next">↓</button>
+    </div>
+
+    <!-- CINEMATIC STYLISH FLOATING SCREEN FOOTER -->
+    <footer class="cinematic-screen-footer">
+        <div class="footer-segment-left">© 2026 AGHAJANYANS AGENCY. REAL ESTATE SERVICE.</div>
+        <div class="footer-segment-right">19 YEARS OF EXCELLENCE</div>
+    </footer>
+
+    <!-- MOBILE SYSTEM FULL NAVIGATION OVERLAY OVERRIDE -->
+    <div class="mobile-navigation-matrix-overlay" id="mobile-overlay">
+        <div class="overlay-mesh-bg"></div>
+        <div class="overlay-content-center">
+            <ul class="mobile-menu-links">
+                <li><a href="#" class="mobile-anchor active" data-panel="0">ԳԼԽԱՎՈՐ</a></li>
+                <li><a href="#" class="mobile-anchor" data-panel="1">ՓՈՐՁԱՌՈՒԹՅՈՒՆ</a></li>
+                <li><a href="#" class="mobile-anchor" data-panel="2">3D ՑՈՒՑԱՍՐԱՀ</a></li>
+                <li><a href="#" class="mobile-anchor" data-panel="3">ՄԵՐ ՀԱՍՑԵՆ</a></li>
+                <li><a href="#" class="mobile-anchor" data-panel="4">ԿԱՊ</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
